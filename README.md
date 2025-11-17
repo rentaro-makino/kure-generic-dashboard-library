@@ -1,0 +1,1 @@
+# kure-generic-dashboard-library
