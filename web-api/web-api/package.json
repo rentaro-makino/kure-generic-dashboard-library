@@ -1,0 +1,22 @@
+{
+  "name": "kure-generic-dashboard-library",
+  "version": "1.0.0",
+  "description": "A dashboard to visualize library usage in Kure City using the Open Data API.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "build": "echo 'Build step not defined'"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.0"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "dashboard",
+    "library",
+    "open-data",
+    "kure"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

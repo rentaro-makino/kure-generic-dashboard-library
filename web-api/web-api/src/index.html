@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>クレ氏図書館利用状況ダッシュボード</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <h1>クレ氏図書館利用状況ダッシュボード</h1>
+    </header>
+    <main>
+        <section id="input-section">
+            <label for="access-token">アクセストークン:</label>
+            <input type="text" id="access-token" placeholder="アクセストークンを入力">
+            <label for="month-select">集計月:</label>
+            <select id="month-select">
+                <option value="2023-01">2023年1月</option>
+                <option value="2023-02">2023年2月</option>
+                <option value="2023-03">2023年3月</option>
+                <!-- 他の月のオプションを追加 -->
+            </select>
+            <button id="fetch-data">データ取得</button>
+        </section>
+        <section id="summary-card">
+            <h2>サマリーカード</h2>
+            <div id="summary-content"></div>
+        </section>
+        <section id="top10-loans">
+            <h2>貸し出し量トップ10</h2>
+            <div id="top10-loans-content"></div>
+        </section>
+        <section id="top10-authors">
+            <h2>作家の人気トップ10</h2>
+            <div id="top10-authors-content"></div>
+        </section>
+        <section id="chart-section">
+            <h2>データ視覚化</h2>
+            <canvas id="myChart"></canvas>
+        </section>
+    </main>
+    <script src="scripts/app.js"></script>
+    <script src="scripts/api.js"></script>
+    <script src="scripts/chart.js"></script>
+</body>
+</html>
